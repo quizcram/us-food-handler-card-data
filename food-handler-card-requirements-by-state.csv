@@ -1,0 +1,52 @@
+state,state_code,statewide_card_law,days_after_hire,valid_years,law,note,source_url,checked
+Alabama,AL,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Alaska,AK,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Arizona,AZ,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Arkansas,AR,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+California,CA,true,30,3,Health and Safety Code §113948,"Exempts some employers (grocery stores, certified farmers' markets, health facilities, school cafeterias and others). Counties with a local program that started before 2009, such as San Diego County, issue their own cards.",https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB476,2026-10-29
+Colorado,CO,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Connecticut,CT,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Delaware,DE,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+District of Columbia,DC,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Florida,FL,true,60,3,Florida Statutes §509.049,Applies to employees of public food service establishments licensed by DBPR; training must come from a DBPR-approved program.,https://www.flsenate.gov/Laws/Statutes/2024/509.049,2026-10-29
+Georgia,GA,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Hawaii,HI,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Idaho,ID,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Illinois,IL,true,30,3,410 ILCS 625/3.06,Food handlers need ANSI-accredited training; certified food protection managers are covered by their own certificate.,https://dph.illinois.gov/topics-services/food-safety/food-handler-training.html,2026-10-29
+Indiana,IN,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Iowa,IA,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Kansas,KS,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Kentucky,KY,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Louisiana,LA,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Maine,ME,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Maryland,MD,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Massachusetts,MA,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Michigan,MI,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Minnesota,MN,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Mississippi,MS,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Missouri,MO,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Montana,MT,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Nebraska,NE,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Nevada,NV,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+New Hampshire,NH,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+New Jersey,NJ,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+New Mexico,NM,true,30,3,7.6.2 NMAC,Card from an ANSI-accredited program; an employer's own approved program can stand in for it.,https://www.env.nm.gov/foodprogram/food-regulation/,2026-10-29
+New York,NY,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+North Carolina,NC,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+North Dakota,ND,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Ohio,OH,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Oklahoma,OK,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Oregon,OR,true,30,3,ORS 624.570,Cards from any Oregon county are valid statewide; a food manager certificate is accepted instead. Out-of-state cards are not.,https://www.oregon.gov/oha/ph/healthyenvironments/foodsafety/pages/cert.aspx,2026-10-29
+Pennsylvania,PA,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Rhode Island,RI,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+South Carolina,SC,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+South Dakota,SD,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Tennessee,TN,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Texas,TX,true,60,2,Health and Safety Code §438.046; Texas Food Establishment Rules,Certified food managers and establishments serving only prepackaged food are exempt. Cards from accredited programs are valid statewide.,https://www.dshs.texas.gov/licensing-food-handler-training-programs/frequently-asked-questions-food-handler-education-or-training-programs,2026-10-29
+Utah,UT,true,30,3,Utah Admin. Code R392-103,"Training certificate within 14 days, then the permit from the local health department within 30. Certified food safety managers are exempt; permits are valid statewide.",https://www.law.cornell.edu/regulations/utah/health/title-R392/rule-R392-103,2026-10-29
+Vermont,VT,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Virginia,VA,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Washington,WA,true,14,"2 (first card), then 3 or 5",RCW 69.06; WAC 246-217,Workers may start before the card if the employer gives safe food handling training first. Cards are valid statewide.,https://doh.wa.gov/community-and-environment/food/food-worker-and-industry/food-worker-card,2026-10-29
+West Virginia,WV,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Wisconsin,WI,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
+Wyoming,WY,false,,,,No statewide food handler card law found; a county or city may require one.,,2026-10-29
